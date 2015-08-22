@@ -12,6 +12,7 @@
 * [Matches](lang.Matches)
 * [Module](lang.Module)
 * [Null](lang.Null)
+* [Number](lang.Number)
 * [Object](lang.Object)
 * [Ref](lang.Ref)
 * [Sequence](lang.Sequence)
