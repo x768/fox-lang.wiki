@@ -41,8 +41,7 @@
 ## Mac OS X
 
 ### Requirement (Least)
-* gcc command
-* cmake
+* OS X 10.9 or Higher
 
 ### Download
 * [fox-osx.dmg](https://x768.sakura.ne.jp/fox-lang/fox-osx.dmg)
