@@ -1,2 +1,2 @@
 ## Contents
-* [GettingStarted]()
+* [Getting Started]()
