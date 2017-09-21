@@ -5,8 +5,8 @@ Represents a boolean value. Possible values are true and false.
 [lang.Object](lang.Object)
 
 ## Ability
-* Comparable
-* Serializable
+* [Comparable](Comparable)
+* [Serializable](Serializable)
 
 ## Constructors
 
