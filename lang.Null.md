@@ -19,7 +19,7 @@ puts Null   // lang.Null
 puts Null() // null
 ```
 
-## Method and Properties
+## Methods and Properties
 
 ### op_cmp(r:[Null](lang.Null)):[Bool](lang.Bool)
 Always returns true.
