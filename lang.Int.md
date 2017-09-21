@@ -59,7 +59,7 @@ puts 1 + 1
 ### op_xor(r:[Int](lang.Int)):[Int](lang.Int)
 ### op_lsh(r:[Int](lang.Int)):[Int](lang.Int)
 ### op_rsh(r:[Int](lang.Int)):[Int](lang.Int)
-Bitwise operator.
+Bitwise operators.
 
 ```
 puts 0x01 | 0x04  // 5
