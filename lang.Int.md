@@ -5,9 +5,9 @@ Represents an arbitrary-length integer value.
 [lang.Number](lang.Number)
 
 ## Ability
-* Comparable
-* Well ordered
-* Serializable
+* [Comparable](Comparable)
+* [Well ordered](Well_ordered)
+* [Serializable](Serializable)
 
 ## Constructors
 
