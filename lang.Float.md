@@ -5,9 +5,9 @@ Represents an IEEE754 floating-point number. Possible values are positive, negat
 [lang.Number](lang.Number)
 
 ## Ability
-* Comparable
-* Well ordered
-* Serializable
+* [Comparable](Comparable)
+* [Well ordered](Well_ordered)
+* [Serializable](Serializable)
 
 ## Constructors
 
