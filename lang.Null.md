@@ -5,8 +5,8 @@ Represents only null.
 [lang.Object](lang.Object)
 
 ## Ability
-* Comparable
-* Serializable
+* [Comparable](Comparable)
+* [Serializable](Serializable)
 
 ## Constructors
 
