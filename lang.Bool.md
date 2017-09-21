@@ -22,4 +22,4 @@ puts Bool(null) // false
 puts Bool(0)    // true!
 ```
 
-## Method and Properties
+## Methods and Properties
