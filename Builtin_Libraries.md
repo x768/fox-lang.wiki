@@ -1,4 +1,5 @@
 ## module lang
+* [lang functions](lang_functions)
 * [Bool](lang.Bool)
 * [Bytes](lang.Bytes)
 * [Class](lang.Class)
