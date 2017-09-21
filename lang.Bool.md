@@ -10,4 +10,16 @@ Represents a boolean value. Possible values are true and false.
 
 ## Constructors
 
+### this()
+Constructs default value false.
+
+### this(obj)
+If obj == null or obj == false, constructs false. Otherwise true.
+
+```
+puts Bool()     // false
+puts Bool(null) // false
+puts Bool(0)    // true!
+```
+
 ## Method and Properties
