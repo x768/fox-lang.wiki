@@ -1,5 +1,5 @@
 ## Contents
-* [Getting Started](Getting Started)
+* [Getting Started](Getting_Started)
 * Grammer
-* [Core Libraries](Core Libraries)
+* [Core Libraries](Core_Libraries)
 * Ext Libraries
