@@ -18,7 +18,6 @@
 * [Ref](lang.Ref)
 * [Regex](lang.Regex)
 * [Sequence](lang.Sequence)
-* [Sequence](lang.Sequence)
 * [Set](lang.Set)
 * [Str](lang.Str)
 * [WeakRef](lang.WeakRef)
