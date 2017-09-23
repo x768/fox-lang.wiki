@@ -16,12 +16,24 @@
 * [Number](lang.Number)
 * [Object](lang.Object)
 * [Ref](lang.Ref)
+* [Regex](lang.Regex)
+* [Sequence](lang.Sequence)
 * [Sequence](lang.Sequence)
 * [Set](lang.Set)
 * [Str](lang.Str)
 * [WeakRef](lang.WeakRef)
 
 ## module io
+* [BytesIO](io.BytesIO)
+* [StreamIO](io.StreamIO)
+
+## module io.file
+* [io.file functions and constants](lo.file_functions_and_constants)
+* [File](io.file.File)
+* [FileIO](io.file.FileIO)
+
+## module locale
+* [Locale](locale.Locale)
 
 ## module time
 * [Date](time.Date)
