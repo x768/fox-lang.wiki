@@ -8,6 +8,8 @@
 * [Frac](lang.Frac)
 * [Function](lang.Function)
 * [Int](lang.Int)
+* [Iterable](lang.Iterable)
+* [Iterator](lang.Iterator)
 * [List](lang.List)
 * [Map](lang.Map)
 * [Matches](lang.Matches)
