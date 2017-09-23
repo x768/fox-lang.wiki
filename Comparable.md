@@ -11,7 +11,7 @@ h[b] = 2
 ```
 
 ## Requirement
-Requires to implement following methods.
+Must implement following methods.
 
 ### op_eq(r):[Bool](lang.Bool)
 Returns true if objects are equival.
