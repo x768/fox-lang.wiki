@@ -12,3 +12,5 @@ Represents an IEEE754 floating-point number. Possible values are positive, negat
 ## Constructors
 
 ## Method and Properties
+### INF:[Float](lang.Float)
+### EPSILON:[Float](lang.Float)
