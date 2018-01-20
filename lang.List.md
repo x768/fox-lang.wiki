@@ -28,7 +28,7 @@ puts List.sized(3)    // [null, null, null]
 puts List.sized(2, 3) // [[null, null, null], [null, null, null]]
 ```
 
-### this.cat(list:[List](lang.List))
+### this.cat(...)
 Concat given lists.
 ```
 puts List.cat([1, 2], [3, 4, 5])  // [1, 2, 3, 4, 5]
