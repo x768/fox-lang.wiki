@@ -71,6 +71,29 @@ puts 1.2e-2d  // 0.012
 ```
 
 ## String riterals
+```
+puts "abc\tdef"
+puts 'C:\Users\fox\Documents'
+puts 'Single quote ''.'
+puts %(abc\tdef)
+puts %q|C:\Users\fox\Documents|
+```
+
+Escape sequence recognized "" and %()
+
+| Escape sequence | Meaning |
+|-----------------|---------|
+| \\\\ | Backslash |
+| \\' | Single quote (') |
+| \\" | Double quote (") |
+| \\b | Backspace |
+| \\f | Formfeed |
+| \\n | Linefeed(LF) |
+| \\r | Carriage return (CR) |
+| \\t | Horizontal Tab (TAB) |
+| \\xHH | Character with hex code (0x00 - 0x80) |
+| \\x{HHHHHH} | Character with hex code (UCS4) |
+| \\uHHHH | Character with hex code (UCS2) |
 
 ## Bytes riterals
 
