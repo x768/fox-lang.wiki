@@ -23,3 +23,24 @@ puts Bool(0)    // true!
 ```
 
 ## Methods and Properties
+
+### op_and(b:[Bool](lang.Bool)):[Bool](lang.Bool)
+### op_or(b:[Bool](lang.Bool)):[Bool](lang.Bool)
+### op_xor(b:[Bool](lang.Bool)):[Bool](lang.Bool)
+
+Above operators always evaluates right side.
+```
+def test1()
+{
+    puts "test1"
+    return false
+}
+def test2()
+{
+    puts "test2"
+    return false
+}
+
+if test1() && test2() {}   // test1
+if test1() & test2() {}    // test1 test2
+```
