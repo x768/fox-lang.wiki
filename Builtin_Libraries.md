@@ -2,6 +2,7 @@
 * [lang functions and constants](lang_functions_and_constants)
 * [Bool](lang.Bool)
 * [Bytes](lang.Bytes)
+* [Char](lang.Char)
 * [Class](lang.Class)
 * [Error](lang.Error)
 * [Float](lang.Float)
@@ -27,6 +28,9 @@
 ## module io
 * [BytesIO](io.BytesIO)
 * [StreamIO](io.StreamIO)
+* [StrIO](io.Utf8IO)
+* [TextIO](io.TextIO)
+* [Utf8IO](io.Utf8IO)
 
 ## module io.file
 * [io.file functions and constants](lo.file_functions_and_constants)
