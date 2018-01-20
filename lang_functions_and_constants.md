@@ -1,13 +1,20 @@
 ## Functions
 
 ### clamp(result, lower, upper):*
-Returns lower if result < lower.
-Returns upper if result > upper.
-
 ```
 puts clamp(3, 1, 10)  // 3
 puts clamp(-1, 1, 10) // 1
 puts clamp(14, 1, 10) // 10
+
+puts clamp(3.2, 1, 10) // TypeError
+puts clamp(Complex(2), Complex(1), Complex(10)) // Error:op_cmp not defined
+```
+
+### min(...):*
+### max(...):*
+```
+puts max(1, 3, 6) // 6
+puts min(Date(2010, 1, 1), Date(2012, 10, 2)) // Date(2010, 1, 1)
 ```
 
 ### typeof(obj):[Class](lang.Class)
