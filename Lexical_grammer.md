@@ -79,7 +79,7 @@ puts %(abc\tdef)
 puts %q|C:\Users\fox\Documents|
 ```
 
-Escape sequence recognized "" and %()
+Escape sequences recognized "" and %()
 
 | Escape sequence | Meaning |
 |-----------------|---------|
@@ -91,11 +91,21 @@ Escape sequence recognized "" and %()
 | \\n | Linefeed(LF) |
 | \\r | Carriage return (CR) |
 | \\t | Horizontal Tab (TAB) |
-| \\xHH | Character with hex code (0x00 - 0x80) |
+| \\xHH | Character with hex code (0x00 - 0x7F) |
 | \\x{HHHHHH} | Character with hex code (UCS4) |
 | \\uHHHH | Character with hex code (UCS2) |
 
 ## Bytes riterals
+```
+// ASCII characters only
+puts b"abc\tdef"
+puts b'C:\Users\fox\Documents'
+puts %B(abc\tdef)
+puts %b(C:\Users\fox\Documents)
+
+puts b"\x41" // A
+puts b"\xFF" // Cannot print
+```
 
 ## Character riterals
 ```
