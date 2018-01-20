@@ -10,4 +10,18 @@
 
 ## module media
 
-## module net
+## module io.net
+
+## module process
+
+## module lang.reflect
+
+## module db.sqlite
+
+## module text.codecvt
+
+## module text.util
+
+## module marshal.xml
+
+## module archive.zip
