@@ -115,6 +115,17 @@ puts c'\u3042' // あ
 ```
 
 ## Regex riterals
+```
+if "abcde".find(/c|d/) {}
+if "abcde".find(/B/i) {}  // ignore case
+if "abc\ndef".find(/c.d/s) {} // dotall
+if "abc\ndef".find(/c$/m) {} // multiline
+if "あいうえお".find(/[あいう]/) {}  // UTF-8
+if "abcdefg".find(/b c d/x) {} // trim space
+
+if %[abcde].find(%r{c|d}) {}
+```
+For more details, see http://www.pcre.org/
 
 ## Keywords
 The following identifiers are used as reserved words.
