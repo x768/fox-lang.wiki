@@ -42,7 +42,9 @@ puts pow(2, 10) // 1024
 ### tanh(n:[Float](lang.Float)):[Float](lang.Float)
 ### tanh(n:[Complex](math.Complex)):[Complex](math.Complex)
 ### exp(n:[Float](lang.Float)):[Float](lang.Float)
+### exp(n:[Complex](math.Complex)):[Complex](math.Complex)
 ### log(n:[Float](lang.Float)):[Float](lang.Float)
+### log(n:[Complex](math.Complex)):[Complex](math.Complex)
 
 ```
 // see <math.h>
