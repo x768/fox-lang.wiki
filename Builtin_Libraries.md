@@ -20,6 +20,7 @@
 * [Null](lang.Null)
 * [Number](lang.Number)
 * [Object](lang.Object)
+* [Range](lang.Range)
 * [Ref](lang.Ref)
 * [Regex](lang.Regex)
 * [Sequence](lang.Sequence)
