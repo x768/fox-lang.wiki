@@ -1,5 +1,15 @@
 ## Functions
 
+### clamp(result, lower, upper):*
+Returns lower if result < lower.
+Returns upper if result > upper.
+
+```
+puts clamp(3, 1, 10)  // 3
+puts clamp(-1, 1, 10) // 1
+puts clamp(14, 1, 10) // 10
+```
+
 ### typeof(obj):[Class](lang.Class)
 Returns object's type.
 ```
