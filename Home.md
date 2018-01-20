@@ -1,6 +1,6 @@
 ## Contents
 * [Getting Started](Getting_Started)
-* [Grammer](Grammer)
+* [Lexical grammer](Lexical_grammer)
 * [Builtin Libraries](Builtin_Libraries)
 * [Core Libraries](Core_Libraries)
 * [Sub Libraries](Sub_Libraries)
