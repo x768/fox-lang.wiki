@@ -5,7 +5,7 @@
 
 ### Download
 * [fox-win64.zip](https://x768.sakura.ne.jp/fox-lang/fox-win64.zip) *RECOMMENDED*
-* [fox-win32.zip](https://x768.sakura.ne.jp/fox-lang/fox-win32.zip) deprecated
+* ~~fox-win32.zip~~
 
 ## Linux (Ubuntu)
 
