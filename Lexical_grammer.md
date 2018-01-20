@@ -60,10 +60,26 @@ puts 1.2e-2 // 0.012
 ```
 
 ## Decimal number riterals
+The following notations are available.
+There is no limit for the length of decimal literals.
+
+```
+puts 0d
+puts 12_000_000_000_000_000_000d
+puts 3.1415_9265_3589d
+puts 1.2e-2d  // 0.012
+```
 
 ## String riterals
 
 ## Bytes riterals
+
+## Character riterals
+```
+puts c'A'
+puts c'\x41'   // A
+puts c'\u3042' // あ
+```
 
 ## Regex riterals
 
