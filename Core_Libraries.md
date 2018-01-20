@@ -1,6 +1,14 @@
+## module archive.zip
+
 ## module crypt
 
+## module db.sqlite
+
 ## module image
+
+## module io.net
+
+## module lang.reflect
 
 ## module math
 * [math functions](math_functions)
@@ -8,20 +16,12 @@
 * [Matrix](math.Matrix)
 * [Vector](math.Vector)
 
+## module marshal.xml
+
 ## module media
 
-## module io.net
-
 ## module process
-
-## module lang.reflect
-
-## module db.sqlite
 
 ## module text.codecvt
 
 ## module text.util
-
-## module marshal.xml
-
-## module archive.zip
