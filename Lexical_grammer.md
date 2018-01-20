@@ -27,3 +27,53 @@ Semicolon splits a physical line over more than one logical line.
 ```
 let a = 10; puts a
 ```
+
+## Integer riterals
+The following notations are available.
+There is no limit for the length of integer literals.
+
+```
+puts 0
+puts 010  // 10 (not an octal number)
+puts 12_000_000_000_000_000_000
+
+puts 0b1000_0101   // binary notation
+puts 0o775         // octal notation
+puts 0xDEADBEEF    // hexadecimal notation
+```
+
+The upper character ('B', 'O' and 'X') causes error.
+```
+puts 0B0101
+puts 0O775
+puts 0Xdeadbeef
+```
+
+## Floating point number riterals
+The following notations are available.
+
+```
+puts 1.0
+puts 3.1415_9265_3589
+puts 3e8    // 300000000
+puts 1.2e-2 // 0.012
+```
+
+## Decimal number riterals
+
+## String riterals
+
+## Bytes riterals
+
+## Regex riterals
+
+## Keywords
+The following identifiers are used as reserved words.
+```
+abstract  break     class     continue  case
+catch     def       default   else      elif
+false     for       if        import    in
+let       null      return    switch    super
+this      throw     true      try       var
+while     yield
+```
