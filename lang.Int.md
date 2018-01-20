@@ -66,3 +66,10 @@ puts 0x01 | 0x04  // 5
 puts 0x07 & 0x09  // 1
 puts 1 << 8       // 256
 ```
+
+### to_char():[Char](lang.Char)
+Converts integer value to a Unicode codepage.
+
+```
+puts 65.to_char()  // A
+```
