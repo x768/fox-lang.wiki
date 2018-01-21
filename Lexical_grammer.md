@@ -120,7 +120,7 @@ if "abcde".find(/c|d/) {}
 if "abcde".find(/B/i) {}  // ignore case
 if "abc\ndef".find(/c.d/s) {} // dotall
 if "abc\ndef".find(/c$/m) {} // multiline
-if "あいうえお".find(/[あいう]/) {}  // UTF-8
+if "あいうえお".find(/[あいう]u/) {}  // UTF-8
 if "abcdefg".find(/b c d/x) {} // trim space
 
 if %[abcde].find(%r{c|d}) {}
