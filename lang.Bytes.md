@@ -1,5 +1,5 @@
 ## Description
-Represents an byte array. 
+Represents a byte array. 
 
 ## Inherits
 [lang.Sequence](lang.Sequence)
