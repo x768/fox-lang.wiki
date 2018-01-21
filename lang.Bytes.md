@@ -15,9 +15,9 @@ Represents a byte array.
 Constructs default value b"".
 
 ### this(obj)
-typeof(obj) == Bytes: this = obj
-typeof(obj) == BytesIO: this = obj.data
-Otherwise: this = obj.to_str().to_bytes()
+* typeof(obj) == Bytes: this = obj
+* typeof(obj) == BytesIO: this = obj.data
+* Otherwise: this = obj.to_str().to_bytes()
 
 ## Methods and Properties
 
